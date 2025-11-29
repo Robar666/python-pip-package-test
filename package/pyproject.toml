@@ -1,0 +1,10 @@
+[project]
+name = "ECKPythonPackage"
+version = "0.1.0"
+description = "My first python package"
+authors = [{ name="Patrick Ecker" }]
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
